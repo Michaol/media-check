@@ -1,5 +1,7 @@
 # Media Unlock Checker
 
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-254cc4)](./LICENSE)
+
 A simplified streaming service unlock detection tool based on [RegionRestrictionCheck](https://github.com/lmc999/RegionRestrictionCheck).
 
 ## Features
@@ -89,7 +91,7 @@ Based on [RegionRestrictionCheck](https://github.com/lmc999/RegionRestrictionChe
 
 ## License
 
-MIT License
+[MITNC-1.0](./LICENSE)
 
 ## Disclaimer
 

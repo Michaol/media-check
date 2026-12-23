@@ -1,5 +1,7 @@
 # 流媒体解锁检测工具
 
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-254cc4)](./LICENSE)
+
 基于 [RegionRestrictionCheck](https://github.com/lmc999/RegionRestrictionCheck) 的简化版流媒体解锁检测工具。
 
 ## 功能特性
@@ -93,7 +95,7 @@ brew install grep coreutils
 
 ## 许可证
 
-MIT License
+[MITNC-1.0](./LICENSE)
 
 ## 免责声明
 
